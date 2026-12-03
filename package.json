@@ -21,12 +21,12 @@
     "heic2any": "^0.0.4",
     "pica": "^10.0.3",
     "pinia": "^4.1.0",
-    "quasar": "^2.35.6",
+    "quasar": "^2.36.0",
     "register-service-worker": "^1.7.2",
     "string-width": "9",
     "vue": "^3.5.46",
     "vue-gtag": "^3.7.1",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

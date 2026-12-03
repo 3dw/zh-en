@@ -7004,6 +7004,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"muggle-string@npm:^1.0.4":
+  version: 1.0.6
+  resolution: "muggle-string@npm:1.0.6"
+  checksum: 10c0/156b9a9010c06cd80601463c321a38348e4b24f19f4b475e886d8d72e10f77664665d6a810357da8c019fd4ec369f03676a719997239cb411bfd613161928c75
+  languageName: node
+  linkType: hard
+
 "multimath@npm:^3.0.0":
   version: 3.0.0
   resolution: "multimath@npm:3.0.0"
@@ -7671,10 +7678,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"quasar@npm:^2.35.6":
-  version: 2.35.6
-  resolution: "quasar@npm:2.35.6"
-  checksum: 10c0/efdcd35db2a2f4b5f784bbf5137020da9975c1017f5584d6068fac574df80c92938997bd91c6e603e88c4d55bd00970942535d44266eb7b482579c8e2f4d66ce
+"quasar@npm:^2.36.0":
+  version: 2.36.0
+  resolution: "quasar@npm:2.36.0"
+  checksum: 10c0/df3fa141229bdb3cb50251a5c184ebb380309549f9de810b3f356fe121707c9fc23f3c540d5c72dd478ce3e69e1e711d8b8c5fb8405f7c1826ceba22889e9a14
   languageName: node
   linkType: hard
 
@@ -9778,9 +9785,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-router@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "vue-router@npm:5.5.1"
+"vue-router@npm:^5.5.3":
+  version: 5.5.3
+  resolution: "vue-router@npm:5.5.3"
   dependencies:
     "@vue-macros/common": "npm:^3.1.4"
     "@vue/devtools-api": "npm:^8.2.1"
@@ -9790,7 +9797,7 @@ __metadata:
     local-pkg: "npm:^2.0.0"
     magic-string: "npm:^1.4.5"
     mlly: "npm:^1.8.2"
-    muggle-string: "npm:^0.4.1"
+    muggle-string: "npm:^1.0.4"
     nostics: "npm:^1.3.0"
     pathe: "npm:^2.0.3"
     picomatch: "npm:^4.0.7"
@@ -9800,10 +9807,10 @@ __metadata:
     unplugin-utils: "npm:^0.3.2"
   peerDependencies:
     "@pinia/colada": ">=0.21.2"
-    "@vue/compiler-sfc": ^3.5.34 || ^4.0.0
+    "@vue/compiler-sfc": ^3.5.34 || ^3.6.0-0 || ^4.0.0
     pinia: ^3.0.4 || ^4.0.2
     vite: ^7.3.0 || ^8.0.0
-    vue: ^3.5.34 || ^4.0.0
+    vue: ^3.5.34 || ^3.6.0-0 || ^4.0.0
   peerDependenciesMeta:
     "@pinia/colada":
       optional: true
@@ -9813,7 +9820,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10c0/8c68e73c3e885c3730ac693f4601840fce947a434492390b7552b667e069f24ad02b73ff6fa405265a5eefc63187b350d44669bb0d1631a02c71839c9b617259
+  checksum: 10c0/381525a5ef6b082776891c7ebd2b102530dd0daf52dfc78eea13ac31d98610ca99227166113568fbb9892e7d0b90ae8adf70deb12588c55931b3b865bb3d25d2
   languageName: node
   linkType: hard
 
@@ -10306,14 +10313,14 @@ __metadata:
     pica: "npm:^10.0.3"
     pinia: "npm:^4.1.0"
     prettier: "npm:^3.10.1"
-    quasar: "npm:^2.35.6"
+    quasar: "npm:^2.36.0"
     register-service-worker: "npm:^1.7.2"
     string-width: "npm:9"
     typescript: "npm:~6.0.3"
     vite-plugin-checker: "npm:^1.0.0"
     vue: "npm:^3.5.46"
     vue-gtag: "npm:^3.7.1"
-    vue-router: "npm:^5.5.1"
+    vue-router: "npm:^5.5.3"
     vue-tsc: "npm:^3.3.14"
     workbox-build: "npm:^7.4.1"
     workbox-cacheable-response: "npm:^7.4.1"
