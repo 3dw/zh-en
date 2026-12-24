@@ -41,7 +41,7 @@
     "prettier": "^3.10.3",
     "typescript": "~6.0.3",
     "vite-plugin-checker": "^1.1.0",
-    "vue-tsc": "^3.4.1",
+    "vue-tsc": "^3.4.4",
     "workbox-build": "^7.4.1",
     "workbox-cacheable-response": "^7.4.1",
     "workbox-core": "^7.4.1",
